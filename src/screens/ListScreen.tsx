@@ -6,6 +6,7 @@ import { useNavigation } from '@react-navigation/native';
 import { useAppContext } from '../context/AppContext';
 import { AnimeEntry } from '../types';
 import LuxionChat from '../components/LuxionChat';
+//import LuxionChat from '../components/LuxionChat';
 
 export default function ListScreen() {
   const { 
@@ -617,7 +618,7 @@ export default function ListScreen() {
       />
 
       {/* Luxion's FAB hides while editing */}
-      {!isListEditMode && <LuxionChat />}
+      {!isListEditMode && < LuxionChat/>}
 
       {/* --- Custom Alert Modal --- */}
       <Modal visible={customAlert.visible} animationType="fade" transparent={true} onRequestClose={() => setCustomAlert({ ...customAlert, visible: false })}>
